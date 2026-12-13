@@ -1,7 +1,7 @@
 class MullTestingAT19 < Formula
   desc "Practical mutation testing for C and C++: Clang/LLVM 19 plugin - Testing"
   homepage "https://github.com/mull-project/mull"
-  version "0.39.1.pr1236"
+  version "0.39.1.pr1242"
   license "Apache-2.0"
 
   livecheck do
@@ -14,8 +14,8 @@ class MullTestingAT19 < Formula
 
   on_macos do
     on_arm do
-      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull-19/versions/0.39.1.pr1236/Mull-19-0.39.1.pr1236-LLVM-19.1.7-macOS-aarch64-26.7.2.zip"
-      sha256 "1e3f4cb07cf787b9131f706c4d68368ca999d3d246b413882e55e4405a235251"
+      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull-19/versions/0.39.1.pr1242/Mull-19-0.39.1.pr1242-LLVM-19.1.7-macOS-aarch64-26.7.3.zip"
+      sha256 "b2a5b1d9cae13c89ab493516f0051e57eb36bd3db3f6c77cedad0b394bf10d2d"
     end
   end
 
