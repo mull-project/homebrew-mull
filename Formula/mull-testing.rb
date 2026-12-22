@@ -1,7 +1,7 @@
 class MullTesting < Formula
   desc "Practical mutation testing for C and C++: core tools - Testing"
   homepage "https://github.com/mull-project/mull"
-  version "0.39.1.pr1243"
+  version "0.39.2.pr1246"
   license "Apache-2.0"
 
   livecheck do
@@ -12,8 +12,8 @@ class MullTesting < Formula
 
   on_macos do
     on_arm do
-      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull/versions/0.39.1.pr1243/Mull-0.39.1.pr1243-macOS-aarch64-26.7.3.zip"
-      sha256 "6b7b7864b2a2ebae22b97675eeaf7e6a8657f4d795708de8a155cbc5c2af0704"
+      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull/versions/0.39.2.pr1246/Mull-0.39.2.pr1246-macOS-aarch64-26.7.3.zip"
+      sha256 "bc3f9a6c0ef7cafc71140ae536757f09cd562c80dc7f1e9b139d5702cb435298"
     end
   end
 
