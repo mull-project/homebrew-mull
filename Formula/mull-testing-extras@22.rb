@@ -1,7 +1,7 @@
 class MullTestingExtrasAT22 < Formula
   desc "Practical mutation testing for C and C++: Clang/LLVM 22 extra tools - Testing"
   homepage "https://github.com/mull-project/mull"
-  version "0.39.2.pr1246"
+  version "0.40.0.pr1247"
   license "Apache-2.0"
 
   livecheck do
@@ -14,8 +14,8 @@ class MullTestingExtrasAT22 < Formula
 
   on_macos do
     on_arm do
-      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull-extras-22/versions/0.39.2.pr1246/Mull-Extras-22-0.39.2.pr1246-LLVM-22.1.8-macOS-aarch64-26.7.3.zip"
-      sha256 "2312cd31cc631d93b2f64ec8aaec7ea6b7f30eba91eb99ccc3dc804d7d6ba937"
+      url "https://dl.cloudsmith.io/public/mull-project/mull-testing/raw/names/mull-extras-22/versions/0.40.0.pr1247/Mull-Extras-22-0.40.0.pr1247-LLVM-22.1.8-macOS-aarch64-26.7.3.zip"
+      sha256 "ca7388c90cc13d37fcf3e2e4f00942d813b8c63432a5e69554e4584a910a1cbe"
     end
   end
 
