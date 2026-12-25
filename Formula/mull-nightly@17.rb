@@ -1,7 +1,7 @@
 class MullNightlyAT17 < Formula
   desc "Practical mutation testing for C and C++: Clang/LLVM 17 plugin - Nightly"
   homepage "https://github.com/mull-project/mull"
-  version "0.39.1.trunk1797228921"
+  version "0.40.0.trunk1798202029"
   license "Apache-2.0"
 
   livecheck do
@@ -14,8 +14,8 @@ class MullNightlyAT17 < Formula
 
   on_macos do
     on_arm do
-      url "https://dl.cloudsmith.io/public/mull-project/mull-nightly/raw/names/mull-17/versions/0.39.1.trunk1797228921/Mull-17-0.39.1.trunk1797228921-LLVM-17.0.6-macOS-aarch64-26.7.3.zip"
-      sha256 "a76f2ed7ae494eee57df9e7b1c72364680de815f9b70e38f1a46185966507af6"
+      url "https://dl.cloudsmith.io/public/mull-project/mull-nightly/raw/names/mull-17/versions/0.40.0.trunk1798202029/Mull-17-0.40.0.trunk1798202029-LLVM-17.0.6-macOS-aarch64-26.7.3.zip"
+      sha256 "86748c843ed2620a0ac386893dbb6b430e12eb0ba8766cff4a13e1f3ce2e957b"
     end
   end
 
