@@ -1,15 +1,15 @@
 class Mull < Formula
   desc "Practical mutation testing for C and C++: core tools"
   homepage "https://github.com/mull-project/mull"
-  version "0.40.0"
+  version "0.41.0"
   license "Apache-2.0"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://dl.cloudsmith.io/public/mull-project/mull-stable/raw/names/mull/versions/0.40.0/Mull-0.40.0-macOS-aarch64-26.7.3.zip"
-      sha256 "c977e08803195abc647dab0aff98eb924ca3d3f7627b070306e0adfe29223330"
+      url "https://dl.cloudsmith.io/public/mull-project/mull-stable/raw/names/mull/versions/0.41.0/Mull-0.41.0-macOS-aarch64-26.7.3.zip"
+      sha256 "d5bb3707f49c006b8bd046dbd8d64b9c3b8f38838964a438297071928c8dd639"
     end
   end
 
